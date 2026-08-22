@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "name": "Tea",
+      "icon": "tea",
+      "items": [
+        {
+          "name": "Small Tea",
+          "price": 5
+        },
+        {
+          "name": "Large Tea",
+          "price": 15
+        },
+        {
+          "name": "Masala Tea",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "name": "Sandwich",
+      "icon": "sandwich",
+      "items": [
+        {
+          "name": "Chilli Cheese Sandwich",
+          "price": 49
+        },
+        {
+          "name": "Cheese Corn Sandwich",
+          "price": 59
+        },
+        {
+          "name": "Veg Cheese Corn Sandwich",
+          "price": 69
+        },
+        {
+          "name": "Japanese Sando (Egg)",
+          "price": 79
+        },
+        {
+          "name": "Chocolate Sandwich",
+          "price": 89
+        },
+        {
+          "name": "Egg Toast",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "name": "Fries",
+      "icon": "fries",
+      "items": [
+        {
+          "name": "French Fries",
+          "price": 49
+        },
+        {
+          "name": "Peri Peri Fries",
+          "price": 59
+        },
+        {
+          "name": "Veg Loaded Fries",
+          "price": 99,
+          "featured": true
+        }
+      ]
+    },
+    {
+      "name": "Maggi",
+      "icon": "bowl",
+      "items": [
+        {
+          "name": "Plain Maggi",
+          "price": 49
+        },
+        {
+          "name": "Peri Peri Maggi",
+          "price": 59,
+          "featured": true
+        },
+        {
+          "name": "Cheese Maggi",
+          "price": 69
+        }
+      ]
+    },
+    {
+      "name": "Soda",
+      "icon": "soda",
+      "items": [
+        {
+          "name": "Masala Soda",
+          "price": 49,
+          "featured": true
+        },
+        {
+          "name": "Virgin Mojito",
+          "price": 49
+        },
+        {
+          "name": "Fruit Mojito",
+          "price": 49
+        }
+      ]
+    },
+    {
+      "name": "Coffee & Shake",
+      "icon": "coffee",
+      "items": [
+        {
+          "name": "Espresso",
+          "price": 30
+        },
+        {
+          "name": "Cappuccino",
+          "price": 79
+        },
+        {
+          "name": "Affogato",
+          "price": 89
+        },
+        {
+          "name": "Latte",
+          "price": 99,
+          "featured": true
+        },
+        {
+          "name": "Cold Coffee",
+          "price": 99
+        },
+        {
+          "name": "Oreo Shake",
+          "price": 99
+        },
+        {
+          "name": "Chocolate Shake",
+          "price": 99
+        }
+      ]
+    }
+  ]
+}
